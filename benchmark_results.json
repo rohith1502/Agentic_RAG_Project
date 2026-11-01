@@ -1,0 +1,114 @@
+{
+  "timestamp": "2026-10-31 23:46:29",
+  "metrics": {
+    "baseline_fcer_pct": 50.0,
+    "proposed_fcer_pct": 0.0,
+    "fcer_reduction_pct": 50.0,
+    "token_savings_pct": -48.48837209302326,
+    "total_baseline_tokens": 1720,
+    "total_proposed_tokens": 2554,
+    "total_queries_evaluated": 10
+  },
+  "query_details": [
+    {
+      "query": "Who is currently leading Project Alpha?",
+      "type": "CURRENT",
+      "ground_truth": "Bob",
+      "baseline_contradiction": true,
+      "proposed_contradiction": false,
+      "baseline_tokens": 171,
+      "proposed_tokens": 258,
+      "tokens_saved": 0
+    },
+    {
+      "query": "What is the current budget allocated to Project Alpha?",
+      "type": "CURRENT",
+      "ground_truth": "$2.5M",
+      "baseline_contradiction": true,
+      "proposed_contradiction": false,
+      "baseline_tokens": 173,
+      "proposed_tokens": 256,
+      "tokens_saved": 0
+    },
+    {
+      "query": "What is the current technology stack of Project Alpha?",
+      "type": "CURRENT",
+      "ground_truth": "Rust & VectorDB",
+      "baseline_contradiction": true,
+      "proposed_contradiction": false,
+      "baseline_tokens": 180,
+      "proposed_tokens": 256,
+      "tokens_saved": 0
+    },
+    {
+      "query": "What is the current operational status of Project Alpha?",
+      "type": "CURRENT",
+      "ground_truth": "In Production",
+      "baseline_contradiction": true,
+      "proposed_contradiction": false,
+      "baseline_tokens": 172,
+      "proposed_tokens": 262,
+      "tokens_saved": 0
+    },
+    {
+      "query": "Where is the current office location of Project Alpha?",
+      "type": "CURRENT",
+      "ground_truth": "Seattle Lab",
+      "baseline_contradiction": true,
+      "proposed_contradiction": false,
+      "baseline_tokens": 169,
+      "proposed_tokens": 256,
+      "tokens_saved": 0
+    },
+    {
+      "query": "Who was leading Project Alpha in 2024?",
+      "type": "HISTORICAL",
+      "ground_truth": "Alice",
+      "baseline_contradiction": false,
+      "proposed_contradiction": false,
+      "baseline_tokens": 171,
+      "proposed_tokens": 253,
+      "tokens_saved": 0
+    },
+    {
+      "query": "What was the budget of Project Alpha in 2024?",
+      "type": "HISTORICAL",
+      "ground_truth": "$1.0M",
+      "baseline_contradiction": false,
+      "proposed_contradiction": false,
+      "baseline_tokens": 171,
+      "proposed_tokens": 253,
+      "tokens_saved": 0
+    },
+    {
+      "query": "What tech stack was Project Alpha using in 2024?",
+      "type": "HISTORICAL",
+      "ground_truth": "Python & PostgreSQL",
+      "baseline_contradiction": false,
+      "proposed_contradiction": false,
+      "baseline_tokens": 175,
+      "proposed_tokens": 258,
+      "tokens_saved": 0
+    },
+    {
+      "query": "What was the project status of Project Alpha in early 2024?",
+      "type": "HISTORICAL",
+      "ground_truth": "Planning Stage",
+      "baseline_contradiction": false,
+      "proposed_contradiction": false,
+      "baseline_tokens": 173,
+      "proposed_tokens": 255,
+      "tokens_saved": 0
+    },
+    {
+      "query": "Where was Project Alpha located in 2024?",
+      "type": "HISTORICAL",
+      "ground_truth": "New York HQ",
+      "baseline_contradiction": false,
+      "proposed_contradiction": false,
+      "baseline_tokens": 165,
+      "proposed_tokens": 247,
+      "tokens_saved": 0
+    }
+  ]
+}
